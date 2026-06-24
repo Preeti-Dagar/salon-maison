@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Salon",
+  "description": "An exquisite, high-end luxury salon experience featuring a white and gold aesthetic, services curation, real-time interactive booking, and a personalized AI Beauty & Style Concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
